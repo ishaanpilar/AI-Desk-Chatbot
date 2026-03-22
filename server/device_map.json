@@ -1,0 +1,12 @@
+{
+  "_comment": "Map friendly device names to Home Assistant entity IDs",
+  "bedroom light": "light.bedroom",
+  "living room light": "light.living_room",
+  "kitchen light": "light.kitchen",
+  "desk lamp": "light.desk_lamp",
+  "fan": "fan.bedroom_fan",
+  "tv": "media_player.living_room_tv",
+  "air conditioner": "climate.ac_unit",
+  "front door": "lock.front_door",
+  "garage": "cover.garage_door"
+}

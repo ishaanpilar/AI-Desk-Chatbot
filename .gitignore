@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment / secrets — NEVER commit these
+server/.env
+server/*.db
+server/.timer_state
+
+# PlatformIO build artifacts
+firmware/.pio/
+firmware/.vscode/
+
+# VS Code
+.vscode/
+
+# Claude settings
+.claude/

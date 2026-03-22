@@ -1,0 +1,19 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+websockets==12.0
+faster-whisper==1.0.3
+openwakeword==0.6.0
+openai>=1.0.0
+edge-tts==6.1.12
+numpy==1.26.4
+soundfile==0.12.1
+python-dotenv==1.0.1
+pydantic-settings==2.5.2
+torch==2.4.0
+torchaudio==2.4.0
+PyOgg>=0.6.14a1
+# DOE Intelligence Layer dependencies
+requests==2.32.3
+google-api-python-client==2.139.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
